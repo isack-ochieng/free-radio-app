@@ -1,5 +1,5 @@
 # Radio
-My friend got a job at a radio station, available radio app functioned online, had ads and didnt have reminders. Couldnt miss his show. Developed my own radio app 😁
+My friend got a job at a radio station, available radio app functioned online, had ads and didnt have reminders. Couldnt miss his show. Developed my own radio app 😁\n
 A native Android FM radio application with local station presets, weekly show reminders, audible alarm alerts, and hardware volume controls.
 
 ## App identity
